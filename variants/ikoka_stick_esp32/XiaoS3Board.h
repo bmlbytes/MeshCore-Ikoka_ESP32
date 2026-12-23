@@ -8,6 +8,6 @@ public:
   XiaoS3Board() { }
 
   const char* getManufacturerName() const override {
-    return "Xiao S3";
+    return "Ikoka Stick (ESP32 S3)";
   }
 };
